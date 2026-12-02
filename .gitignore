@@ -1,0 +1,11 @@
+# Ignore sensitive credentials
+.env
+Neo4j-*.txt
+
+# Ignore Python virtual environment & cache
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore temporary generated HTML graph files
+*.html
